@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', 'Trebuchet MS', 'Marker Felt', ui-sans-serif, system-ui, sans-serif;
+  background-color: #fffaf5;
+}
